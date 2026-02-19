@@ -1,0 +1,79 @@
+
+\documentclass[polish,12pt,twoside,a4paper]{report}
+
+\input{style.tex}
+
+%definicja przydatnych poleceń
+\newcommand{\wydzial}{KOLEGIUM INFORMATYKI STOSOWANEJ}
+\newcommand{\kierunek}{Kierunek: INFORMATYKA}
+%\newcommand{\specjalnosc}{Specjalność: Teleinformatyka}
+\newcommand{\autor}{Dawid Kuraś}
+\newcommand{\album}{Nr albumu studenta w70683}
+\newcommand{\temat}{System Fakturowania}
+\newcommand{\promotor}{mgr inż. Ewa Żeszławska}
+\newcommand{\typpracy}{Dokumentacja projektu}
+\newcommand{\miasto}{Rzeszów}
+\newcommand{\rok}{2026}
+\usepackage[hidelinks]{hyperref}
+\begin{document}
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{1}
+
+% *************** Włączenie definicji pierwszych stron ***************
+\input{front.tex}
+
+
+% *************** Część główna pracy ***************
+\input{wstep.tex}
+\addcontentsline{toc}{chapter}{Wstęp}
+\newpage
+\input{R1.tex}
+\newpage
+\input{R2.tex}
+\newpage
+\input{R3.tex}
+\newpage
+\input{R4.tex}
+\newpage
+\input{R5.tex}
+\newpage
+
+\addcontentsline{toc}{chapter}{Spis rysunków}
+\listoffigures
+\newpage
+
+\begin{thebibliography}{6}
+\addcontentsline{toc}{chapter}{Bibliografia}
+
+
+\bibitem[1]{Albahari2021}
+J.~Albahari, E.~Johannsen,
+\textit{C\# 8.0 w pigułce},
+Helion, Gliwice, 2021 lub nowsze.
+
+\bibitem[2]{Miles2020}
+R.~S.~Miles,
+\textit{C\#: zacznij programować!},
+Helion, Gliwice, 2020 lub nowsze.
+
+\bibitem[3]{Gajda2013}
+W.~Gajda,
+\textit{Git: rozproszony system kontroli wersji},
+Helion, Gliwice, 2013 lub nowsze.
+
+\bibitem[4]{MicrosoftVS}
+Microsoft,
+\textit{Visual Studio — dokumentacja},
+\url{https://learn.microsoft.com/pl-pl/visualstudio/windows/?view=visualstudio}
+
+\bibitem[5]{JSON}
+\textit{Jak zapisywać obiekty .NET jako JSON (serializacja)},
+\url{https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/how-to}
+\end{thebibliography}
+
+%\input{back}%
+
+
+
+
+\end{document}

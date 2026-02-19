@@ -1,0 +1,77 @@
+
+\chapter{Cele i opis projektu}
+
+\section{Wzorzec repozytorium}
+Wzorzec projektowy \textit{repozytorium} stanowi jedną z najczęściej stosowanych metod organizacji dostępu do danych w aplikacjach. Jego głównym celem jest oddzielenie logiki biznesowej od logiki związanej z trwałym przechowywaniem danych. Umożliwia to utrzymanie spójności kodu, uproszczenie testowania oraz możliwość łatwej wymiany technologii składowania danych bez konieczności ingerencji w pozostałe elementy systemu.
+
+Repozytorium pełni rolę pośrednika pomiędzy warstwą logiki aplikacji a źródłem danych. Zawiera ono metody pozwalające na wykonywanie operacji dodawania, aktualizacji, odczytu oraz usuwania obiektów. Wykorzystanie repozytorium znacząco zwiększa czytelność i modularność projektu, ponieważ warstwa nadrzędna posługuje się obiektowym interfejsem zamiast bezpośrednio manipulować plikami, bazami danych lub innymi strukturami.
+
+W aplikacji fakturowej repozytorium zostało zaimplementowane jako klasa generyczna \texttt{Repository<T>}, która pozwala na obsługę różnych typów danych dziedziczących po klasie bazowej \texttt{BaseEntity}. Dane zapisywane są w plikach JSON, co zapewnia ich trwałość przy zachowaniu prostoty implementacji.
+
+\subsection{Zalety wzorca repozytorium}
+Do najważniejszych korzyści wynikających z zastosowania omawianego wzorca należą:
+\begin{itemize}
+    \item \textbf{Separacja logiki biznesowej od danych} -- umożliwia skupienie się na działaniach aplikacji, bez konieczności zajmowania się sposobem zapisu danych.
+    \item \textbf{Łatwość rozszerzania} -- dodanie nowego typu danych wymaga jedynie stworzenia odpowiedniej klasy modelu.
+    \item \textbf{Łatwość testowania} -- repozytorium można zastąpić atrapą (mock), co pozwala testować logikę bez zapisu danych.
+    \item \textbf{Spójny interfejs} -- niezależnie od typu danych dostęp do nich odbywa się w jednolity sposób.
+\end{itemize}
+
+\section{Model danych}
+Model danych aplikacji obejmuje zestaw klas reprezentujących elementy występujące w procesie tworzenia faktury: klienta, produkt, pozycję faktury oraz sam dokument faktury. Każda z tych klas odzwierciedla rzeczywiste obiekty biznesowe i zawiera właściwości umożliwiające zapis oraz odczyt danych.
+
+Wszystkie modele dziedziczą po klasie \texttt{BaseEntity}, która zapewnia podstawową własność \texttt{Id}. Dzięki temu repozytorium może automatycznie nadawać identyfikatory kolejnym obiektom.
+
+\subsection{Model klienta}
+Klasa \texttt{Customer} reprezentuje odbiorcę faktury. Zawiera ona podstawowe dane identyfikacyjne:
+\begin{itemize}
+    \item \textbf{Name} -- nazwa lub imię i nazwisko klienta,
+    \item \textbf{NIP} -- numer identyfikacji podatkowej.
+\end{itemize}
+Model ten wykorzystywany jest przy tworzeniu faktury jako element określający kontrahenta.
+
+\subsection{Model produktu}
+Klasa \texttt{Product} reprezentuje pojedynczy produkt lub usługę. Zawiera ona następujące właściwości:
+\begin{itemize}
+    \item \textbf{Name} -- nazwa produktu,
+    \item \textbf{Price} -- cena jednostkowa netto.
+\end{itemize}
+Za pomocą tych danych aplikacja jest w stanie obliczyć wartości finansowe dla pozycji faktury.
+
+\subsection{Model pozycji faktury}
+Klasa \texttt{InvoiceItem} opisuje jedną pozycję widniejącą na fakturze. Składa się ona z następujących elementów:
+\begin{itemize}
+    \item \textbf{Product} -- produkt, którego dotyczy pozycja,
+    \item \textbf{Quantity} -- ilość zakupionych sztuk produktu.
+\end{itemize}
+
+Dodatkowo obiekt pozycji posiada właściwości obliczane automatycznie na podstawie ceny jednostkowej oraz ilości:
+\begin{itemize}
+    \item \textbf{TotalNetto} -- łączna wartość netto pozycji,
+    \item \textbf{VatAmount} -- wartość podatku VAT (23\%),
+    \item \textbf{TotalBrutto} -- łączna wartość brutto pozycji.
+\end{itemize}
+
+\subsection{Model faktury}
+Klasa \texttt{Invoice} stanowi centralny element aplikacji. Łączy ona informacje o kliencie oraz liście pozycji faktury. Udostępnia również właściwości obliczeniowe:
+\begin{itemize}
+    \item \textbf{TotalNetto} -- suma wartości netto wszystkich pozycji,
+    \item \textbf{TotalVat} -- łączna wartość podatku VAT,
+    \item \textbf{TotalBrutto} -- łączna wartość brutto dokumentu.
+\end{itemize}
+
+Model faktury pozwala na prezentację danych w sposób przejrzysty i zgodny z rzeczywistymi dokumentami spotykanymi w systemach sprzedażowych.
+
+\section{Przechowywanie danych w formacie JSON}
+Aplikacja wykorzystuje pliki JSON jako format trwałego przechowywania danych. Jest to rozwiązanie lekkie i wygodne w użyciu, ponieważ dane w tym formacie są:
+\begin{itemize}
+    \item czytelne dla człowieka,
+    \item łatwe do serializacji i deserializacji,
+    \item kompatybilne z wieloma narzędziami i językami programowania.
+\end{itemize}
+
+Repozytorium wykorzystuje bibliotekę \texttt{System.Text.Json} do automatycznego zapisu i odczytu list obiektów. Dzięki temu użytkownik aplikacji nie musi zajmować się formatem danych ani sposobem ich przechowywania.
+
+\section{Podsumowanie}
+W niniejszym rozdziale przedstawiono podstawy teoretyczne dotyczące działania aplikacji do fakturowania, w tym sposób organizacji dostępu do danych za pomocą repozytoriów oraz strukturę modeli składających się na dokument faktury. Wiedza ta stanowi fundament dla zrozumienia projektu aplikacji oraz zasad jej implementacji, które omówione są w kolejnych rozdziałach.
+

@@ -1,0 +1,42 @@
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.exe
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.deps.json
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.runtimeconfig.json
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.dll
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.pdb
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.GeneratedMSBuildEditorConfig.editorconfig
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.AssemblyInfoInputs.cache
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.AssemblyInfo.cs
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.csproj.CoreCompileInputs.cache
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.dll
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\obj\Debug\net10.0\refint\InvoiceSystem.dll
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.pdb
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.genruntimeconfig.cache
+\\192.168.65.19\Users_G_L$\dawid.kuras\Documents\Projekt C#\InvoiceSystem\obj\Debug\net10.0\ref\InvoiceSystem.dll
+C:\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.exe
+C:\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.deps.json
+C:\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.runtimeconfig.json
+C:\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.dll
+C:\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.pdb
+C:\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.AssemblyInfoInputs.cache
+C:\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.AssemblyInfo.cs
+C:\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.csproj.CoreCompileInputs.cache
+C:\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.dll
+C:\Projekt C#\InvoiceSystem\obj\Debug\net10.0\refint\InvoiceSystem.dll
+C:\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.pdb
+C:\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.genruntimeconfig.cache
+C:\Projekt C#\InvoiceSystem\obj\Debug\net10.0\ref\InvoiceSystem.dll
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.exe
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.deps.json
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.runtimeconfig.json
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.dll
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\bin\Debug\net10.0\InvoiceSystem.pdb
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.AssemblyInfoInputs.cache
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.AssemblyInfo.cs
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.csproj.CoreCompileInputs.cache
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.dll
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\obj\Debug\net10.0\refint\InvoiceSystem.dll
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.pdb
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\obj\Debug\net10.0\InvoiceSystem.genruntimeconfig.cache
+C:\Users\dawik\Downloads\Projekt C#\Projekt C#\InvoiceSystem\obj\Debug\net10.0\ref\InvoiceSystem.dll

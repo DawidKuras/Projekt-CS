@@ -1,0 +1,57 @@
+
+\chapter{Projekt aplikacji}
+
+\section{Architektura systemu}
+Projektowana aplikacja została oparta na architekturze warstwowej, w której oddzielono warstwę modelu danych, warstwę logiki dostępu do danych oraz warstwę interfejsu użytkownika. Takie podejście pozwala na czytelność kodu, łatwość rozbudowy oraz możliwość wymiany sposobu przechowywania danych bez naruszania pozostałej części aplikacji.
+
+Warstwa interfejsu użytkownika została zrealizowana jako menu tekstowe w konsoli. Użytkownik otrzymuje zestaw funkcji, takich jak dodawanie klientów, dodawanie produktów, wyświetlanie danych oraz tworzenie faktur. Logika ta znajduje się w pliku \texttt{Program.cs}.
+
+Warstwa dostępu do danych korzysta z wzorca repozytorium, który odpowiada za zapis i odczyt obiektów do plików JSON. Każdy typ danych korzysta z instancji repozytorium, która pracuje na innym pliku.
+
+\subsection{Struktura folderów}
+Aplikacja została podzielona na trzy główne obszary:
+
+\begin{itemize}
+    \item \textbf{Program} -- punkt wejścia do aplikacji (\texttt{Program.cs}) obsługujący interakcję z użytkownikiem.
+    \item \textbf{Models} -- klasy opisujące logikę biznesową:
+    \begin{itemize}
+        \item \texttt{Customer}
+        \item \texttt{Product}
+        \item \texttt{InvoiceItem}
+        \item \texttt{Invoice}
+    \end{itemize}
+    \item \textbf{Repositories} -- klasa \texttt{Repository} odpowiedzialna za trwały zapis danych.
+\end{itemize}
+
+\subsubsection{Modele danych}
+Model danych obejmuje cztery podstawowe klasy:
+
+\begin{itemize}
+    \item \textbf{Customer} -- przechowuje dane klienta: nazwę oraz NIP.
+    \item \textbf{Product} -- zawiera informacje o produkcie, w tym nazwę oraz cenę netto.
+    \item \textbf{InvoiceItem} -- pozycja faktury wraz z obliczeniami netto, VAT oraz brutto.
+    \item \textbf{Invoice} -- finalny dokument faktury, łączący dane klienta z pozycjami.
+\end{itemize}
+\begin{figure}[!ht]
+\subsection{Diagram klas}
+Poniżej przedstawiono diagram klas opisujący relacje pomiędzy głównymi elementami aplikacji:\newline
+
+\centering
+    \includegraphics[width=14cm]{figures/diagram.png}
+    \caption{\footnotesize Diagram klas przedstawiający relacje pomiędzy modelami danych aplikacji.}
+    \label{fig:diagramKlas}
+\end{figure}
+
+\section{Opis działania programu}
+Główny moduł aplikacji (\texttt{Program.cs}) zawiera pętlę menu oraz obsługę operacji wykonywanych przez użytkownika. W zależności od wyboru użytkownika, program:
+
+\begin{itemize}
+    \item dodaje klienta,
+    \item dodaje produkt,
+    \item wyświetla listy klientów i produktów,
+    \item tworzy fakturę,
+    \item wyświetla istniejące faktury.
+\end{itemize}
+
+Każdy obiekt dodawany jest do repozytorium, które następnie zapisuje go do pliku JSON.
+

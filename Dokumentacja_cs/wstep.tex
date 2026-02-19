@@ -1,0 +1,14 @@
+\chapter*{Wstęp}
+
+Celem niniejszej pracy jest opracowanie oraz implementacja prostej aplikacji konsolowej umożliwiającej generowanie faktur sprzedażowych wraz z podstawowymi obliczeniami wartości netto, podatku VAT oraz wartości brutto. Projekt ten został zrealizowany w języku C#, z wykorzystaniem platformy .NET oraz mechanizmu serializacji danych do formatu JSON. Aplikacja stanowi przykład praktycznego zastosowania wzorca projektowego \textit{repozytorium}, który pozwala oddzielić logikę zarządzania danymi od sposobu ich trwałego przechowywania.
+
+Współczesne systemy sprzedażowe, nawet w niewielkich przedsiębiorstwach, wymagają przechowywania informacji o klientach, produktach oraz wystawianych dokumentach. Z tego względu niezbędne jest zaprojektowanie narzędzia, które pozwala na sprawne zarządzanie danymi oraz generowanie dokumentów w sposób uporządkowany i powtarzalny. Implementowana aplikacja realizuje te cele w uproszczonej formie, zapewniając jednocześnie przejrzystość działania i łatwość dalszej rozbudowy.
+
+W ramach projektu zaimplementowano moduł obsługi klientów, produktów oraz faktur. Dane zapisywane są w plikach JSON z użyciem generycznego repozytorium, co gwarantuje trwałość informacji pomiędzy kolejnymi uruchomieniami programu. Interakcja z użytkownikiem odbywa się za pośrednictwem menu konsolowego, umożliwiającego wykonywanie podstawowych operacji: dodawanie danych, przeglądanie istniejących wpisów oraz tworzenie nowych faktur.
+
+Praca składa się z trzech głównych części. W pierwszej przedstawiono podstawy teoretyczne dotyczące wzorca repozytorium oraz modelowania danych w aplikacjach obiektowych. Druga część opisuje projekt systemu, jego architekturę oraz zależności pomiędzy poszczególnymi modułami. Trzecia część prezentuje implementację aplikacji, sposób jej działania oraz przygotowane metody testowania funkcjonalności.
+
+Opracowana aplikacja stanowi przykład praktycznego połączenia teorii programowania obiektowego z implementacją funkcjonalnego narzędzia, które może stanowić podstawę do dalszego rozwoju w bardziej zaawansowany, profesjonalny system fakturowania.
+
+Pliki źródłowe do projektu są zamieszczone w repozytorium GitHub pod wskazanym adresem: \\
+\textbf{\url{https://github.com/DawidKuras/Projekt-CS.git}}

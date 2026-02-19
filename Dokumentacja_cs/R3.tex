@@ -1,0 +1,91 @@
+
+\chapter{Implementacja i testowanie}
+
+\section{Interakcja z użytkownikiem}
+Interakcja z użytkownikiem odbywa się poprzez menu tekstowe zaimplementowane w pliku \texttt{Program.cs}. Po uruchomieniu aplikacji użytkownik otrzymuje listę dostępnych operacji oraz możliwość wyboru jednej z nich poprzez wpisanie odpowiedniej liczby.
+
+Menu umożliwia:
+\begin{itemize}
+   \item dodawanie klienta,
+    \item dodawanie produktu,
+    \item wyświetlanie list danych,
+    \item tworzenie faktury,
+    \item wyświetlanie utworzonych faktur.
+\end{itemize}
+
+\subsection{Kluczowe funkcjonalności}
+Aplikacja implementuje podstawowe funkcje systemu fakturowania.
+
+\subsubsection{Dodawanie klienta}
+Dodanie klienta polega na podaniu przez użytkownika danych takich jak nazwa i numer NIP. Następnie tworzony jest obiekt \texttt{Customer}, który zostaje zapisany do repozytorium.
+
+\subsubsection{Dodawanie produktu}
+Podczas dodawania produktu użytkownik podaje nazwę i cenę netto produktu. Na podstawie tych danych tworzony jest obiekt \texttt{Product}.
+
+\subsubsection{Tworzenie faktury}
+Proces tworzenia faktury obejmuje:
+\begin{enumerate}
+    \item wybór klienta,
+    \item dodawanie pozycji faktury,
+    \item obliczenie sumy netto, VAT i brutto dokumentu,
+    \item zapisanie faktury w repozytorium.
+\end{enumerate}
+
+\section{Testowanie aplikacji}
+
+\subsection{Testy ręczne}
+Testowanie aplikacji polega na uruchamianiu programu oraz wykonywaniu operacji takich jak dodawanie klientów, produktów i generowanie faktur. Użytkownik może zweryfikować wyniki poprzez przeglądanie danych znajdujących się w repozytoriach.
+
+\subsection{Testy logiki obliczeniowej}
+Testy obejmują sprawdzenie poprawności wartości zwracanych przez:
+\begin{itemize}
+    \item \texttt{TotalNetto},
+    \item \texttt{VatAmount},
+    \item \texttt{TotalBrutto}.
+\end{itemize}
+
+\subsection{Zrzuty ekranu z działania programu}
+
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=12cm]{figures/Menu_glowne.png}
+    \caption{\footnotesize Główne menu aplikacji konsolowej.}
+\end{figure}
+
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=12cm]{figures/dodawanie_klienta.png}
+    \caption{\footnotesize Formularz dodawania nowego klienta.}
+\end{figure}
+
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=12cm]{figures/dodawanie_produktu.png}
+    \caption{\footnotesize Formularz dodawania nowego produktu.}
+\end{figure}
+
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=12cm]{figures/wyswietalanie_klientow.png}
+    \caption{\footnotesize Przegląd zapisanych klientów.}
+\end{figure}
+
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=12cm]{figures/Wystawianie_faktury.png}
+    \caption{\footnotesize Proces tworzenia nowej faktury.}
+\end{figure}
+
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=14cm]{figures/wyswietlanie_wystawionych_faktur.png}
+    \caption{\footnotesize Lista utworzonych faktur wraz z podsumowaniem wartości netto, VAT i brutto.}
+\end{figure}
+
+
